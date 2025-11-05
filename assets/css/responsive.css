@@ -1,0 +1,307 @@
+@media (min-width: 1366px){
+.container {
+max-width: 1240px;
+}
+
+}
+@media (min-width: 1600px){
+
+
+}
+@media (min-width: 1280px){
+}
+@media (min-width:768px){
+
+}
+@media (max-width: 1600px){
+}
+@media (max-width: 1300px){
+.scrollbar {
+height: 560px;
+overflow-y: scroll;
+margin-bottom: 25px;
+overflow-x: hidden;
+}
+.main-menu-part .address-navbar p {
+padding-bottom: 20px;
+font-size: 16px;
+}
+.nav-bar-main ul li a { font-size: 40px; }
+.our-service-box-content h2, .india-commerce-tittle h2 {
+font-size: 45px;
+}
+.india-commerce-slider .slider-img{
+width: 350px;
+height: 350px;
+}
+.india-commerce-slider .slick-slide img {
+display: block;
+object-fit: fill;
+width: 100%;
+}
+
+}
+@media (max-width: 1200px){
+.india-commerce-slider .slider-img{
+width: 350px;
+height: 350px;
+}
+.india-commerce-slider .slick-slide img {
+display: block;
+object-fit: fill;
+width: 100%;
+}
+}
+@media (max-width: 1100px) {
+.our-service-box-content h2, .india-commerce-tittle h2 {
+font-size: 35px;
+}
+.slider-img {
+width: 350px;
+height: 350px;
+}
+.wrapper-jouney-content img{
+	width: 80%;
+}
+.wrapper-jouney-content .button-know-more a {
+	padding: 12px 12px;
+	font-size: 10px;
+}
+.one-box {left: 11%;top: -55px;}
+.two-box {left: 28%;top: -18px;}
+.three-box {right: -22%;top: -25px;}
+.four-box {left: 2%;top: 28%;}
+.five-box {left: 25%; top: 23%}
+.six-box {right: -15%;top: 28%;}
+.seven-box{right: -47%;top: 23%;}
+.eight-box{left: 22%;bottom: 28%!important;}
+.nine-box {right: 2%;bottom: 28%;}
+.ten-box {right: -29%; bottom: 28%}
+.eleven-box {right: -55%; bottom:-1%}
+.twelve-box {right: -1%; bottom:-4%}
+
+}
+@media (max-width: 1000px) {
+.scrollbar {height: 600px;}
+.main-menu-part .address-navbar p {
+padding-bottom: 20px;
+font-size: 15px;
+}
+.nav-bar-main ul li a {
+font-size: 35px;
+}
+.know-more-box {
+position: inherit;
+}
+.know-more-box.float-end {
+float: none !important;
+text-align: center;
+}
+.brand-lift { margin-bottom:20px; }
+.india-commerce-tittle .button-know-more { padding-bottom: 30px; }
+.slider-img img{ width: 100%; }
+.india-commerce{ padding-left: 0px; }
+.wrapper-journey {
+    margin-top: 22px;
+    text-align: left;
+}
+.wrapper-jouney-content{ display: none; }
+.wrapper-howit-work-main:after {
+    width: 200px;
+    height: 195px;
+}
+.wrapper-jouney-mobile{ 
+	display: block; 
+	height: 35vh;
+	  overflow-y: scroll;
+	  scroll-timeline-name: --containerTimeline;
+	  scroll-timeline-axis: block;
+	  display: flex;
+	  flex-direction: column;
+	  align-items: center;
+
+}
+.wrapper-journey h3{ font-size: 16px; font-weight: 600; position: relative; }
+.wrapper-journey h3 span{
+    font-size: 30px;
+    position: absolute;
+    top: -7px;
+    transform: rotate(328deg);
+}
+}
+@media (max-width: 880px) {
+HTML, body {
+width: 100%;
+overflow-x: hidden;
+}
+}
+@media (max-width: 767px) {
+.footer-address.float-end {
+float: left!important;
+}
+.footer-address{ padding-top: 30px; }
+.footer-address p {
+text-align: left;
+}
+.india-commerce-slider .slider-img {
+width: 250px;
+height: 250px;
+}
+.faq-accordion-content{padding: 10px 18px 30px 18px;}
+.faq-accordion-title.active h3 {
+padding-top: 0px;
+}
+.wrapper-howit-work-main:after {
+	width: 200px;
+	height: 195px;
+}
+
+}
+@media (max-width: 676px) {
+.nav-bar-main ul li a {
+font-size: 20px;
+-webkit-text-stroke: 0.7px #0F2B25;
+}
+.nav-bar-main ul li span { font-size: 12px; }
+.video-text h1 {
+font-size: 30px;
+color: #ffffff;
+}
+.container-fluid.ps-5.pe-5{ padding-left: 15px!important; padding-right: 15px!important; }
+.video-text {
+position: absolute;
+top: 30%;
+left: 4%;
+right: 4%;
+}
+.menu-logo {
+padding: 20px 0px;
+}
+.container__open .menu {
+padding-right: 0px;}
+.wrapper-yourgatway.py-100, .wrapper-howit-work-main.py-100, .wrapper-growth-main.py-100,
+.wrapper-industries-main.py-100, .wrapper-blog-main.py-100{
+padding: 50px 0px;
+}
+.india-commerce-main {
+padding: 50px 0px;
+}
+.wrapper-howit-work-main.mt-80{
+margin-top: 40px;
+}
+.our-service-box-content h2,.india-commerce-tittle h2 {
+font-size: 30px;
+}
+.our-service-box-content h3 {
+font-size: 15px;
+}
+.our-service-box {
+position: relative;
+padding: 30px 15px;
+overflow: hidden;
+}
+.know-more-box img{
+width: 50%;
+}
+.faq-accordion-title h3 { font-size: 15px; }
+.brand-lift { width: 100%; }
+.brand-lift img{ width: 100%; }
+.brand-lift-bottom-content {
+padding-top: 30px;
+}
+.india-commerce-tittle .button-know-more { padding-bottom: 30px; }
+.india-commerce-paragra p {font-size: 14px;}
+.industries-slider .slick-list {
+padding-right: 0;
+}
+.container-fluid.ps-5.pe-5{ padding-left: 0px; padding-right: 0px; }
+.blog-slider-main .slick-list {
+padding-right:0px;
+}
+.item-blog-slider-img img{ width: 100%; }
+.blog-main-arow {
+padding-right: 15px;
+padding-top: 40px;
+}
+.blog-slider-main .slick-dots, .slick-next, .slick-prev {
+top: -30%;
+right: 14px;
+}
+.footer-main {
+
+border-top-left-radius: 70px;
+border-top-right-radius: 70px;
+padding-top: 65px;
+padding-bottom: 60px;
+}
+.header {padding: 5px 0px;}
+.india-commerce-slider .slider-img {
+text-align: center;
+width: 200px;
+height: 200px;
+padding-top: 20px;
+margin: 0px auto;
+padding-top: 10px;
+}
+.button-know-more a span i {
+	font-size: 20px;}
+.button-know-more a{padding: 11px 12px; font-size: 12px;}
+.wrapper-howit-work-main:after {
+    width: 132px;
+    height: 126px;
+}
+}
+@media (max-width: 576px) {
+
+.our-service-tab ul.tabs li {
+padding: 15px 22px;
+font-size: 15px;
+height: 63px;
+}
+.blog-slider-main .slick-dots, .slick-next, .slick-prev {
+top: -18%;
+right: 14px;
+}
+.footer-nav-bar ul li a {
+font-size: 11px;
+}
+.footer-nav-bar ul li{ width: 40%; }
+.footer-nav-bar ul li a {
+font-size: 12px;
+}
+.copyright-nav-main {
+width: 100%;
+flex-wrap: wrap;
+}
+}
+@media (max-width:450px){
+.our-service-box-content h2, .india-commerce-tittle h2 {
+font-size:25px;
+}
+.our-service-tab ul.tabs li {
+padding: 14px 14px;
+font-size: 14px;
+height: 63px;
+}
+.blog-slider-main .slick-dots, .slick-next, .slick-prev {
+top: -20%;
+right: 14px;
+}
+.faq-accordion-title h3 { font-size: 13px; }
+}
+@media (max-width: 375px) {
+.our-service-tab ul.tabs li {
+padding: 10px;
+font-size: 13px;
+height: 55px;
+}
+.our-service-box-content h2, .india-commerce-tittle h2 {
+font-size: 20px;
+}
+.our-service-box {
+position: relative;
+padding: 15px;
+overflow: hidden;
+}
+
+}
